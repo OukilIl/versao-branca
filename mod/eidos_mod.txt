@@ -1,0 +1,11 @@
+# Written by kenon.
+name = Pokémon Versão Branca (Português, unofficial)
+order = 0
+description = Unofficial conversion of Elite dos Quatro Traduções' Versão Branca 1.0: Pokémon White in Portuguese. Not created or supported by Elite dos Quatro.
+author = Elite dos Quatro Traduções (unofficial conversion by bryanalvesov-sys with kenon)
+version = 1.0.1
+game = white
+tags = translation, portuguese, unofficial
+icon = species 644
+link = Versão Branca at Elite dos Quatro | https://e4t.com.br/downloads/arquivo/20-pokemon-versao-branca/
+link = bryanalvesov-sys's conversion | https://github.com/bryanalvesov-sys/Tradu-o-Pokemon-Black-port-pc-
